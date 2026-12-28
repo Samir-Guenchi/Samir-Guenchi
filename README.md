@@ -116,6 +116,8 @@ I work on medical RAG, reinforcement learning for RAG and long-context LLMs. The
 - 🥇 **1st place**, ESAA Innovation Marathon 2026
 - 🏅 **4th place** in a team, DevFest Algiers 2026, FinTech challenge
 - 🏅 **6th place** in a team, EXAI 2026, national AI datathon
+- 📊 **Data Science Datathon 2023**: predictive modelling for Yassir and Société Générale
+- 🧩 **300+ algorithm problems** solved on Codeforces and LeetCode
 - 🧑‍🏫 **Coach** for the Algerian Olympiad in Informatics, 2024
 
 ## 🧰 Toolbox
@@ -123,7 +125,7 @@ I work on medical RAG, reinforcement learning for RAG and long-context LLMs. The
 | | |
 |---|---|
 | 🌐 **Web and mobile** | React, Next.js, TypeScript, Node.js, React Native, Flutter, Shopify |
-| 🤖 **AI** | Python, PyTorch, FastAPI, LangGraph, RAG, agents, reinforcement learning |
+| 🤖 **AI** | Python, PyTorch, TensorFlow, scikit-learn, Hugging Face, LangChain, LangGraph, FastAPI, RAG, agents, reinforcement learning |
 | 🚚 **Data and delivery** | PostgreSQL, MongoDB, Kafka, Docker, GitHub Actions, automated tests, SEO |
 | 💬 **Languages** | Arabic (native), English (C1–C2), French (B2–C1) |
 
