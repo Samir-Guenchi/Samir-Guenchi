@@ -89,13 +89,13 @@ Each picture opens the full story: the problem, what I did and where it stands.
 
 ## 💼 Experience
 
-- **BeLogic AI**, Brussels: AI & agentic engineer, building VOXORA <sub>(Sep 2026 – now)</sub>
-- **Balaenoptera**, Finland (remote): Co-founder: business decisions rehearsed in simulation. I build the orchestrator and agents <sub>(Sep 2026 – now)</sub>
-- **FEMTO-ST**, Besançon: Research intern on MedRAG, medical question answering <sub>(Jul 2026 – now)</sub>
-- **Djezzy × majestEYE**, Algiers: Data analyst in a team: governance, cleaning, KPIs, then an agent that answers with SQL <sub>(Jun – Jul 2026)</sub>
-- **Algérie Poste**, Algiers: Full-stack intern: an e-commerce platform on web and mobile <sub>(Dec 2025 – Feb 2026)</sub>
-- **ENOF**, Maghnia: Network and systems intern <sub>(Jul – Nov 2025)</sub>
-- **HR Technology**, Algiers: Front-end intern <sub>(Jul – Aug 2023)</sub>
+- **BeLogic AI**, Brussels · AI & agentic engineer, building VOXORA <sub>(Sep 2026 – now)</sub>
+- **Balaenoptera**, Finland (remote) · Co-founder: business decisions rehearsed in simulation. I build the orchestrator and agents <sub>(Sep 2026 – now)</sub>
+- **FEMTO-ST**, Besançon · Research intern on MedRAG, medical question answering <sub>(Jul 2026 – now)</sub>
+- **Djezzy × majestEYE**, Algiers · Data analyst in a team: governance, cleaning, KPIs, then an agent that answers with SQL <sub>(Jun – Jul 2026)</sub>
+- **Algérie Poste**, Algiers · Full-stack intern: an e-commerce platform on web and mobile <sub>(Dec 2025 – Feb 2026)</sub>
+- **ENOF**, Maghnia · Network and systems intern <sub>(Jul – Nov 2025)</sub>
+- **HR Technology**, Algiers · Front-end intern <sub>(Jul – Aug 2023)</sub>
 
 ## 💡 Research
 
